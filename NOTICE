@@ -1,0 +1,13 @@
+FoldBlock
+Copyright 2026 Zhicheng Zheng.
+
+FoldBlock loads model weights and modeling code from these upstream projects:
+  - Fast-dLLM v2 7B (https://huggingface.co/Efficient-Large-Model/Fast_dLLM_v2_7B)
+  - SDAR-8B-Chat (https://huggingface.co/JetLM/SDAR-8B-Chat)
+  - LLaDA2.0-mini (https://huggingface.co/inclusionAI/LLaDA2.0-mini)
+
+Benchmark references: Biography (Pan et al., arXiv:2510.09885),
+LongBioBench (Yang et al., NeurIPS 2025), SynthLang (Saito et al.,
+NAACL 2025), and SynthWorlds (Gu et al., ICLR 2026).
+
+Upstream model weights, code, and datasets are subject to their own licenses.

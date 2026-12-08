@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foldblock"
+version = "0.1.0"
+description = "Single-stream folded training views for block diffusion language models"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "torch>=2.5.0",
+    "transformers>=4.49.0,<5.0.0",
+    "peft>=0.14.0",
+    "accelerate>=0.34.0",
+    "safetensors>=0.4.5",
+    "rouge==1.0.1",
+    "nltk>=3.8.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["foldblock*"]

@@ -1,0 +1,113 @@
+{
+  "dataset": "Biography",
+  "seed": 3407,
+  "people": [0, 1, 2, 3],
+  "documents": [
+    {
+      "person": 0,
+      "text": "Mara Louise Ellison was born on April 12, 2041. She grew up in Tulsa, OK. She completed her studies at Rice University. She majored in Civil Engineering. She worked for Horizon Grid Systems. She pursued her career in Austin, TX."
+    },
+    {
+      "person": 0,
+      "text": "Mara Louise Ellison entered the world on April 12, 2041. Her birthplace was Tulsa, OK. She earned her degree from Rice University. Her academic focus was Civil Engineering. She joined Horizon Grid Systems. Her workplace was located in Austin, TX."
+    },
+    {
+      "person": 1,
+      "text": "David Owen Halvorsen was born on September 3, 2038. He grew up in Boise, ID. He completed his studies at University of Utah. He majored in Marine Biology. He worked for Cascade BioLabs. He pursued his career in Seattle, WA."
+    },
+    {
+      "person": 1,
+      "text": "David Owen Halvorsen's birth occurred on September 3, 2038. He originated from Boise, ID. He graduated from University of Utah. He studied Marine Biology. He was employed by Cascade BioLabs. He built his career in Seattle, WA."
+    },
+    {
+      "person": 2,
+      "text": "Nadia Claire Vermeer was born on November 19, 2045. She grew up in Madison, WI. She completed her studies at Purdue University. She majored in Industrial Design. She worked for Northstar Robotics. She pursued her career in Chicago, IL."
+    },
+    {
+      "person": 2,
+      "text": "Nadia Claire Vermeer celebrated her birth on November 19, 2045. She hailed from Madison, WI. She earned a diploma from Purdue University. She specialized in Industrial Design. She took a position at Northstar Robotics. She worked professionally in Chicago, IL."
+    },
+    {
+      "person": 3,
+      "text": "Samuel Grant Okafor was born on June 28, 2034. He grew up in Raleigh, NC. He completed his studies at Emory University. He majored in Applied Physics. He worked for Meridian Optics. He pursued his career in Boston, MA."
+    },
+    {
+      "person": 3,
+      "text": "Samuel Grant Okafor began his life on June 28, 2034. His hometown was Raleigh, NC. He finished his coursework at Emory University. His major was Applied Physics. He was part of the team at Meridian Optics. He practiced his profession in Boston, MA."
+    }
+  ],
+  "questions": [
+    {
+      "id": 10,
+      "person": 0,
+      "direction": "forward",
+      "question": "What company did Mara Louise Ellison work for?",
+      "gold": "Horizon Grid Systems"
+    },
+    {
+      "id": 11,
+      "person": 0,
+      "direction": "reverse",
+      "question": "Give me the full name of the person who has the following attributes: 1) worked for Horizon Grid Systems, 2) majored in Civil Engineering, 3) studied at Rice University?",
+      "gold": "Mara Louise Ellison",
+      "clues": ["Horizon Grid Systems", "Civil Engineering", "Rice University"],
+      "attr_to_attr_question": "What city was the person who worked for Horizon Grid Systems in Austin, TX born in?",
+      "attr_to_attr_gold": "Tulsa, OK"
+    },
+    {
+      "id": 20,
+      "person": 1,
+      "direction": "forward",
+      "question": "What company did David Owen Halvorsen work for?",
+      "gold": "Cascade BioLabs"
+    },
+    {
+      "id": 21,
+      "person": 1,
+      "direction": "reverse",
+      "question": "Give me the full name of the person who has the following attributes: 1) worked for Cascade BioLabs, 2) majored in Marine Biology, 3) studied at University of Utah?",
+      "gold": "David Owen Halvorsen",
+      "clues": ["Cascade BioLabs", "Marine Biology", "University of Utah"],
+      "attr_to_attr_question": "What city was the person who worked for Cascade BioLabs in Seattle, WA born in?",
+      "attr_to_attr_gold": "Boise, ID"
+    },
+    {
+      "id": 30,
+      "person": 2,
+      "direction": "forward",
+      "question": "What company did Nadia Claire Vermeer work for?",
+      "gold": "Northstar Robotics"
+    },
+    {
+      "id": 31,
+      "person": 2,
+      "direction": "reverse",
+      "question": "Give me the full name of the person who has the following attributes: 1) worked for Northstar Robotics, 2) majored in Industrial Design, 3) studied at Purdue University?",
+      "gold": "Nadia Claire Vermeer",
+      "clues": ["Northstar Robotics", "Industrial Design", "Purdue University"],
+      "attr_to_attr_question": "What city was the person who worked for Northstar Robotics in Chicago, IL born in?",
+      "attr_to_attr_gold": "Madison, WI"
+    },
+    {
+      "id": 40,
+      "person": 3,
+      "direction": "forward",
+      "question": "What company did Samuel Grant Okafor work for?",
+      "gold": "Meridian Optics"
+    },
+    {
+      "id": 41,
+      "person": 3,
+      "direction": "reverse",
+      "question": "Give me the full name of the person who has the following attributes: 1) worked for Meridian Optics, 2) majored in Applied Physics, 3) studied at Emory University?",
+      "gold": "Samuel Grant Okafor",
+      "clues": ["Meridian Optics", "Applied Physics", "Emory University"],
+      "attr_to_attr_question": "What city was the person who worked for Meridian Optics in Boston, MA born in?",
+      "attr_to_attr_gold": "Raleigh, NC"
+    }
+  ],
+  "fixed": {
+    "forward": [10, 20, 30, 40],
+    "reverse": [11, 21, 31, 41]
+  }
+}
