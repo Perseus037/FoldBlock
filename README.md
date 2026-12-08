@@ -4,9 +4,12 @@
 
 ### The Block Boundary Curse:<br>How Block Diffusion Language Models Bring Back the Reversal Curse
 
-**Zhicheng Zheng**
+**Zhicheng Zheng<sup>1,*</sup> · Cheng Zhang<sup>1,*</sup> · Shengping Yu<sup>2</sup> · Tianxiang Zhao<sup>1,†</sup>**
 
-The Hong Kong University of Science and Technology (Guangzhou)
+<sup>1</sup> The Hong Kong University of Science and Technology (Guangzhou)<br>
+<sup>2</sup> Imperial College London
+
+<sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.
 
 <a href="#citation"><img src="assets/badges/paper.svg" alt="Cite FoldBlock"></a>
 &nbsp;
@@ -100,7 +103,7 @@ The bundled corpus demonstrates the JSON format. The paper's benchmarks are base
 ```bibtex
 @unpublished{zheng2026foldblock,
   title  = {The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse},
-  author = {Zheng, Zhicheng},
+  author = {Zheng, Zhicheng and Zhang, Cheng and Yu, Shengping and Zhao, Tianxiang},
   year   = {2026},
   note   = {Manuscript}
 }
