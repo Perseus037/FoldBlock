@@ -11,7 +11,9 @@
 
 <sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.
 
-<a href="#citation"><img src="assets/badges/paper.svg" alt="Cite FoldBlock"></a>
+<a href="https://arxiv.org/abs/2612.13531"><img src="assets/badges/arxiv.svg" alt="arXiv paper"></a>
+&nbsp;
+<a href="https://arxiv.org/pdf/2612.13531"><img src="assets/badges/paper.svg" alt="Read the paper PDF"></a>
 &nbsp;
 <a href="#main-results"><img src="assets/badges/models.svg" alt="Supported backbones"></a>
 &nbsp;
@@ -101,11 +103,12 @@ The bundled corpus demonstrates the JSON format. The paper's benchmarks are base
 ## Citation
 
 ```bibtex
-@unpublished{zheng2026foldblock,
-  title  = {The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse},
-  author = {Zheng, Zhicheng and Zhang, Cheng and Yu, Shengping and Zhao, Tianxiang},
-  year   = {2026},
-  note   = {Manuscript}
+@article{zheng2026foldblock,
+  title   = {The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse},
+  author  = {Zheng, Zhicheng and Zhang, Cheng and Yu, Shengping and Zhao, Tianxiang},
+  journal = {arXiv preprint arXiv:2612.13531},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.13531}
 }
 ```
 
